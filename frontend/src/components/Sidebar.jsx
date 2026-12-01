@@ -30,7 +30,50 @@ function Sidebar({ onNavigate }) {
     return (
         <aside className="sidebar">
             <div className="brand">
-                <div className="brand-icon">S</div>
+                <div className="brand-icon">
+                    <svg
+                            viewBox="0 0 64 44"
+                            aria-hidden="true"
+                        >
+                            <path
+                                d="M4 22
+                                C15 7, 28 3, 32 3
+                                C36 3, 49 7, 60 22
+                                C49 37, 36 41, 32 41
+                                C28 41, 15 37, 4 22Z"
+                                fill="none"
+                                stroke="currentColor"
+                                strokeWidth="2.2"
+                            />
+
+                            <rect
+                                x="23"
+                                y="21"
+                                width="4"
+                                height="9"
+                                rx="1"
+                                fill="currentColor"
+                            />
+
+                            <rect
+                                x="30"
+                                y="16"
+                                width="4"
+                                height="14"
+                                rx="1"
+                                fill="currentColor"
+                            />
+
+                            <rect
+                                x="37"
+                                y="11"
+                                width="4"
+                                height="19"
+                                rx="1"
+                                fill="currentColor"
+                            />
+                        </svg>
+                </div>
 
                 <div>
                     <div className="brand-name">SpendWise</div>

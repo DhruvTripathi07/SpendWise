@@ -133,6 +133,7 @@ button:disabled {
 .sidebar {
     width: 250px;
     min-height: 100vh;
+    height: 100%;
     padding: 28px 18px 20px;
     border-right: 1px solid var(--border);
     background: var(--bg-sidebar);
@@ -152,13 +153,16 @@ button:disabled {
 .brand-icon {
     width: 46px;
     height: 46px;
-    border: 1px solid var(--green);
     border-radius: 13px;
     display: grid;
     place-items: center;
     color: var(--green);
     font-size: 25px;
     font-weight: 600;
+
+    filter:    
+        drop-shadow(0 0 7px rgba(66, 220, 162, 0.35))
+        drop-shadow(0 0 18px rgba(66, 220, 162, 0.18));
 }
 
 .brand-name {
@@ -231,7 +235,9 @@ button:disabled {
 }
 
 .user-card {
-    position: relative;
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
     border: 1px solid #1a1f23;
     border-radius: 13px;
     overflow: hidden;
