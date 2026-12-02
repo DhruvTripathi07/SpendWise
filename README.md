@@ -1,3 +1,4 @@
 # SpendWise
-An AI-powered personal expense tracker built using Java, Spring Boot, MySQL, and JavaScript.
+Full-stack expense tracker built with Java, Spring Boot, MySQL and JavaScript. \
+JWT authentication, spending analytics, budget tracking and rule-based monthly insights.
 <!-- Testing contribution graph -->
