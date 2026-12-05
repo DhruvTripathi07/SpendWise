@@ -42,4 +42,5 @@ The frontend communicates with the Spring Boot backend through REST endpoints. T
 | Frontend | Vercel |
 | Backend | Railway |
 | Database | Railway (MySQL) |
+
 **Live Application:** https://spend-wise-red-nine.vercel.app/
