@@ -1,4 +1,4 @@
-# SpendWise 💸
+# SpendWise 
 **A full-stack personal finance management application for tracking expenses, managing budgets, and analysing spending habits.**
 
 🌐 [Live Application](https://spend-wise-red-nine.vercel.app/) | 📂 [GitHub Repository](https://github.com/DhruvTripathi07/SpendWise)
